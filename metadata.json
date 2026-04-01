@@ -1,0 +1,5 @@
+{
+  "name": "Thai Electricity Cost Calculator",
+  "description": "Calculate electricity costs in Thailand with a built-in database of computer components (CPU, GPU, ASIC) from the last 10 years.",
+  "requestFramePermissions": []
+}
